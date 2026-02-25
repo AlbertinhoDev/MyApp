@@ -24,7 +24,7 @@
 **Summary**
 Проект демонстрирует опыт в проектировании production-архитектуры iOS-приложения: от безопасной авторизации и хранения данных до устойчивой навигации, масштабируемого сервисного слоя и адаптивного UI.
 
-**==============================================================================================**
+**=========================================================================================**
 
 About the Project
 A copy of an iOS application being developed for a startup project. UI elements, texts, and visual components have been modified to comply with corporate confidentiality requirements. The core code (architecture, services) has been preserved. The application is still under active development. It is being built with a focus on scalable architecture, resilience to network conditions, and clean navigation between independent user flows.
