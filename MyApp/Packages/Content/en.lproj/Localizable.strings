@@ -1,0 +1,187 @@
+/* 
+  Localizable.strings
+  English
+*/
+//MARK: - Global
+"global.lowSignal" = "Low signal strength";
+"global.checkSignal" = "Check your internet connection";
+
+//MARK: - Login.Onboar
+"onboard.greetingsPage.title" = "Hello dear!\nI'll show you\nmy app!";
+"onboard.greetingsPage.buttonTitle" = "start";
+
+"onboard.descriptionPage.desc1" = "This is";
+"onboard.descriptionPage.desc2" = "Here you can";
+"onboard.descriptionPage.desc3" = "see my\napplication";
+"onboard.descriptionPage.desc4" = "and my skills";
+"onboard.descriptionPage.desc5" = "ready to watch? great!\nenjoy browsing\nmy code and UI";
+"onboard.descAndPresPages.buttonNext" = "Next";
+
+"onboard.presentationPage1.title" = "there should be some\ndescription here";
+"onboard.presentationPage2.title" = "and there should be\nsome description here too";
+"onboard.presentationPage3.title" = "and here too";
+"onboard.presentationPage4.title" = "and there should be\nsome description here too";
+"onboard.presentationPage5.title" = "and here too!!!";
+"onboard.presentationPages.buttonSkip" = "Skip";
+
+//MARK: - Login.Auth
+"auth.mainPage.title" = "New here?";
+"auth.mainPage.subTitle1" = "Create an account";
+"auth.mainPage.buttonSignUp" = "sign up";
+"auth.mainPage.info1" = "By creating an account, I agree with The";
+"auth.mainPage.info2" = " Terms of Service";
+"auth.mainPage.info3" = " and ";
+"auth.mainPage.info4" = "Privacy Policy";
+"auth.mainPage.subTitle2" = "Already have an account";
+"auth.mainPage.buttonSignIn" = "Sign In";
+
+//MARK: - FirstProfile
+"firstProfile.nextButton" = "Next";
+
+"firstProfile.baseInfo.namePage.title" = "Let's get started!";
+"firstProfile.baseInfo.namePage.subTitle" = "What's your name?";
+"firstProfile.baseInfo.namePage.baseInfo" = "You won’t be able to change the name later";
+"firstProfile.baseInfo.namePage.countSymbols" = "15 symbols max";
+
+"firstProfile.baseInfo.birthdayPage.title" = "More about you";
+"firstProfile.baseInfo.birthdayPage.subTitle" = "What's your date of birth?";
+"firstProfile.baseInfo.birthdayPage.placeholder" = "DD/MM/YYYY";
+"firstProfile.baseInfo.birthdayPage.minor" = "Unfortunately, we are unable to register\nanyone under 18 years old.";
+
+"firstProfile.baseInfo.racePage.title" = "More about you";
+"firstProfile.baseInfo.racePage.subTitle" = "Are you a human or an elf?";
+"firstProfile.baseInfo.racePage.human" = "Human";
+"firstProfile.baseInfo.racePage.elf" = "Elf";
+
+"firstProfile.baseInfo.interestPage.title" = "What do you like?";
+"firstProfile.baseInfo.interestPage.subTitle" = "This will be you interests. You can always change it.\nPlease, choose 3 interests maximum";
+"firstProfile.baseInfo.interestPage.interest1" = "German cars";
+"firstProfile.baseInfo.interestPage.interest2" = "American cars";
+"firstProfile.baseInfo.interestPage.interest3" = "French cars";
+"firstProfile.baseInfo.interestPage.interest4" = "English cars";
+"firstProfile.baseInfo.interestPage.interest5" = "Japanese cars";
+"firstProfile.baseInfo.interestPage.interest6" = "Russian cars";
+"firstProfile.baseInfo.interestPage.interest7" = "Korean cars";
+
+"firstProfile.baseInfo.location.request" = "Allow me to access this\ndevice's location?";
+"firstProfile.baseInfo.location.allow" = "Allow";
+"firstProfile.baseInfo.location.dontAllow" = "Don't allow";
+"firstProfile.baseInfo.location.description" = "You must allow me\naccess to your device's location.\nWithout it, I won't be able to\nfind you.";
+"firstProfile.baseInfo.location.error" = "Sorry, you can’t proceed without\nlocation";
+
+"firstProfile.aboutMe.lifestyle" = "Lifestyle";
+"firstProfile.aboutMe.aboutMe" = "About me";
+"firstProfile.aboutMe.addAboutMe" = "Add about me...";
+
+"firstProfile.aboutMe.bumper" = "Bumper";
+"firstProfile.aboutMe.bumper.green" = "Green bumper";
+"firstProfile.aboutMe.bumper.red" = "Red bumper";
+"firstProfile.aboutMe.bumper.black" = "Black bumper";
+"firstProfile.aboutMe.bumper.blue" = "Blue bumper";
+
+"firstProfile.aboutMe.mileage" = "Mileage";
+"firstProfile.aboutMe.mileage.mileage1k" = "Mileage 1000 km";
+"firstProfile.aboutMe.mileage.mileage10k" = "Mileage 10000 km";
+"firstProfile.aboutMe.mileage.mileage20k" = "Mileage 20000 km";
+"firstProfile.aboutMe.mileage.mileage50k" = "Mileage 50000 km";
+"firstProfile.aboutMe.mileage.mileage80k" = "Mileage 80000 km";
+"firstProfile.aboutMe.mileage.mileage100k" = "Mileage 100000 km";
+"firstProfile.aboutMe.mileage.mileage150k" = "Mileage 150000 km";
+"firstProfile.aboutMe.mileage.mileage200k" = "Mileage 200000 km";
+
+"firstProfile.aboutMe.something" = "Something";
+"firstProfile.aboutMe.something.none" = "None";
+"firstProfile.aboutMe.something.something1" = "Something 1";
+"firstProfile.aboutMe.something.something2" = "Something 2";
+"firstProfile.aboutMe.something.something3" = "Something 3";
+"firstProfile.aboutMe.something.something4" = "Something 4";
+"firstProfile.aboutMe.something.something5" = "Something 5";
+"firstProfile.aboutMe.something.something6" = "Something 6";
+"firstProfile.aboutMe.something.something7" = "Something 7";
+
+"firstProfile.aboutMe.drink" = "Drink";
+"firstProfile.aboutMe.drink.never" = "Never";
+"firstProfile.aboutMe.drink.lessthanmonthly" = "Less than monthly";
+"firstProfile.aboutMe.drink.monthly" = "Monthly";
+"firstProfile.aboutMe.drink.weekly" = "Weekly";
+"firstProfile.aboutMe.drink.dailyOrAlmostDaily" = "Daily or almost daily";
+"firstProfile.aboutMe.drink.occasionally" = "Occasionally";
+
+"firstProfile.aboutMe.pets" = "Pets";
+"firstProfile.aboutMe.pets.none" = "None";
+"firstProfile.aboutMe.pets.1Dog" = "1 Dog";
+"firstProfile.aboutMe.pets.2Dogs" = "2 Dogs";
+"firstProfile.aboutMe.pets.3Dogs" = "3 Dogs";
+"firstProfile.aboutMe.pets.4Dogs" = "4 Dogs";
+"firstProfile.aboutMe.pets.5Dogs" = "5 Dogs";
+"firstProfile.aboutMe.pets.6Dogs" = "6 Dogs";
+"firstProfile.aboutMe.pets.7Dogs" = "7 Dogs";
+"firstProfile.aboutMe.pets.8Dogs" = "8 Dogs";
+"firstProfile.aboutMe.pets.9Dogs" = "9 Dogs";
+"firstProfile.aboutMe.pets.10Dogs" = "10 Dogs";
+"firstProfile.aboutMe.pets.11Dogs" = "11 Dogs";
+
+"firstProfile.aboutMe.interests" = "Interests";
+"firstProfile.aboutMe.interests.1" = "1";
+"firstProfile.aboutMe.interests.2" = "2";
+"firstProfile.aboutMe.interests.3" = "3";
+"firstProfile.aboutMe.interests.4" = "4";
+"firstProfile.aboutMe.interests.5" = "5";
+"firstProfile.aboutMe.interests.6" = "6";
+"firstProfile.aboutMe.interests.7" = "7";
+"firstProfile.aboutMe.interests.8" = "8";
+"firstProfile.aboutMe.interests.9" = "9";
+"firstProfile.aboutMe.interests.10" = "10";
+"firstProfile.aboutMe.interests.11" = "11";
+"firstProfile.aboutMe.interests.12" = "12";
+"firstProfile.aboutMe.interests.13" = "13";
+"firstProfile.aboutMe.interests.14" = "14";
+"firstProfile.aboutMe.interests.15" = "15";
+"firstProfile.aboutMe.interests.16" = "16";
+"firstProfile.aboutMe.interests.17" = "17";
+"firstProfile.aboutMe.interests.18" = "18";
+"firstProfile.aboutMe.interests.19" = "19";
+"firstProfile.aboutMe.interests.20" = "20";
+"firstProfile.aboutMe.interests.21" = "21";
+"firstProfile.aboutMe.interests.22" = "22";
+"firstProfile.aboutMe.interests.23" = "23";
+"firstProfile.aboutMe.interests.24" = "24";
+"firstProfile.aboutMe.interests.25" = "25";
+"firstProfile.aboutMe.interests.26" = "26";
+"firstProfile.aboutMe.interests.27" = "27";
+"firstProfile.aboutMe.interests.28" = "28";
+"firstProfile.aboutMe.interests.29" = "29";
+"firstProfile.aboutMe.interests.30" = "30";
+"firstProfile.aboutMe.interests.31" = "31";
+"firstProfile.aboutMe.interests.32" = "32";
+"firstProfile.aboutMe.interests.33" = "33";
+"firstProfile.aboutMe.interests.34" = "34";
+"firstProfile.aboutMe.interests.35" = "35";
+"firstProfile.aboutMe.interests.36" = "36";
+"firstProfile.aboutMe.interests.37" = "37";
+"firstProfile.aboutMe.interests.38" = "38";
+"firstProfile.aboutMe.interests.39" = "39";
+"firstProfile.aboutMe.interests.40" = "40";
+"firstProfile.aboutMe.interests.41" = "41";
+"firstProfile.aboutMe.interests.42" = "42";
+"firstProfile.aboutMe.interests.43" = "43";
+"firstProfile.aboutMe.interests.44" = "44";
+"firstProfile.aboutMe.interests.45" = "45";
+"firstProfile.aboutMe.interests.46" = "46";
+"firstProfile.aboutMe.interests.47" = "47";
+"firstProfile.aboutMe.interests.48" = "48";
+"firstProfile.aboutMe.interests.49" = "49";
+"firstProfile.aboutMe.interests.50" = "50";
+"firstProfile.aboutMe.interests.51" = "51";
+"firstProfile.aboutMe.interests.52" = "52";
+"firstProfile.aboutMe.interests.53" = "53";
+
+"firstProfile.aboutMe.language" = "Language";
+"firstProfile.aboutMe.languagesYouSpeak" = "Languages You Speak";
+"firstProfile.aboutMe.language.russian" = "russian";
+"firstProfile.aboutMe.language.english" = "english";
+"firstProfile.aboutMe.language.polish" = "polish";
+"firstProfile.aboutMe.language.spanish" = "spanish";
+"firstProfile.aboutMe.language.italian" = "italian";
+"firstProfile.aboutMe.language.french" = "french";
+"firstProfile.aboutMe.language.portuguese" = "portuguese";

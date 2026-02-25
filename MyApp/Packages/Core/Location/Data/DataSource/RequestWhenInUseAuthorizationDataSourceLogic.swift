@@ -1,0 +1,3 @@
+protocol RequestWhenInUseAuthorizationDataSourceLogic {
+    func requestWhenInUseAuthorization()
+}

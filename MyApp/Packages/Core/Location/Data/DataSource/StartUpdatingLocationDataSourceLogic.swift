@@ -1,0 +1,4 @@
+
+protocol StartUpdatingLocationDataSourceLogic {
+    func startUpdatingLocation()
+}

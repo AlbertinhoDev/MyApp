@@ -1,0 +1,3 @@
+protocol RequestWhenInUseAuthorizationRepositoryLogic {
+    func requestWhenInUseAuthorization()
+}

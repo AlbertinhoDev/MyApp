@@ -1,0 +1,3 @@
+protocol RequestLocationRepositoryLogic {
+    func requestLocation()
+}

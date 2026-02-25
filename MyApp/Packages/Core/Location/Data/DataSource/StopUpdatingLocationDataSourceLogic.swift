@@ -1,0 +1,3 @@
+protocol StopUpdatingLocationDataSourceLogic {
+    func stopUpdatingLocation()
+}
